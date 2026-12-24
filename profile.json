@@ -1,0 +1,175 @@
+{
+  "version": 1,
+  "login": "sshremoteh",
+  "seed": "#B36CFF",
+  "seedFromAvatar": false,
+  "scheme": "monochrome",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "wave",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "buttons"
+  ],
+  "hidden": [
+    "buttons"
+  ],
+  "hero": {
+    "greeting": "i am",
+    "name": "Sinorias",
+    "subtitle": "Building Rust, Android, Linux/Omarchy, and web tools — from Minecraft launchers to local audio & P2P utilities.",
+    "typing": false,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "code",
+        "label": "Rust, Kotlin, Python, C++, JS, QML"
+      }
+    ]
+  },
+  "about": {
+    "title": "I am",
+    "items": [
+      {
+        "icon": "code",
+        "label": "Systems & app developer"
+      },
+      {
+        "icon": "palette",
+        "label": "Into Material 3 & clean UI"
+      },
+      {
+        "icon": "favorite",
+        "label": "Open-source builder"
+      },
+      {
+        "icon": "brand:linux",
+        "label": "Linux / Omarchy / Hyprland"
+      },
+      {
+        "icon": "brand:android",
+        "label": "Android & native tooling"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Main",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:kotlin",
+            "label": "Kotlin"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JS"
+          }
+        ]
+      },
+      {
+        "title": "Tools",
+        "items": [
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          },
+          {
+            "icon": "brand:android",
+            "label": "Android"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:githubactions",
+            "label": "GitHub Actions"
+          },
+          {
+            "icon": "brand:github",
+            "label": "GitHub"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "Nebula-Launcher",
+      "riff-web",
+      "agypatch",
+      "soulshale-android"
+    ],
+    "overrides": {
+      "soulshale-android": {
+        "text": "Minecraft Java & Bedrock crossplay server on Android with built-in iroh QUIC P2P bridge."
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub",
+    "stars": "Stars",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/sshremoteh"
+      },
+      {
+        "icon": "language",
+        "url": "https://sshremoteh.github.io"
+      }
+    ],
+    "variant": "chip",
+    "fill": "brand",
+    "card": true,
+    "shape": "soft"
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://sshremoteh.github.io",
+        "style": "filled"
+      }
+    ]
+  }
+}
