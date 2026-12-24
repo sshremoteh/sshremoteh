@@ -1,7 +1,7 @@
 {
- "key": "38ebe84e",
+ "key": "88568228",
  "stars": 4,
- "contributions": 100,
+ "contributions": 102,
  "repos": 18,
  "followers": 1,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 10,
+    "c": 12,
     "day": 24,
     "today": true
    },
@@ -143,7 +143,44 @@
   "current": 3,
   "longest": 4
  },
- "pins": [],
+ "pins": [
+  {
+   "name": "Nebula-Launcher",
+   "url": "https://github.com/sshremoteh/Nebula-Launcher",
+   "text": "Nebula Launcher for Android - Minecraft Java Edition 26.3 Rust Client",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "agypatch",
+   "url": "https://github.com/sshremoteh/agypatch",
+   "text": "Native Omarchy Qt Quick GUI for patching Antigravity binaries",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "riff-web",
+   "url": "https://github.com/sshremoteh/riff-web",
+   "text": "Browser & mobile port of Riff music player with offline audio cache and download support",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "soulshale-android",
+   "url": "https://github.com/sshremoteh/soulshale-android",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ],
  "all": [
   {
    "name": "Nebula-Launcher",
