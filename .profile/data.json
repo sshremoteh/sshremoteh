@@ -1,17 +1,17 @@
 {
- "key": "88568228",
+ "key": "5861ba88",
  "stars": 4,
- "contributions": 102,
- "repos": 18,
+ "contributions": 66,
+ "repos": 12,
  "followers": 1,
  "languages": [
   [
    "Rust",
-   38507604
+   38442321
   ],
   [
    "Python",
-   6428898
+   6164128
   ],
   [
    "JavaScript",
@@ -19,19 +19,19 @@
   ],
   [
    "Java",
-   3887261
-  ],
-  [
-   "C",
-   1341402
+   3265677
   ],
   [
    "CSS",
    1116000
   ],
   [
-   "Kotlin",
-   825947
+   "HTML",
+   610230
+  ],
+  [
+   "QML",
+   440577
   ]
  ],
  "days": [
@@ -42,7 +42,7 @@
     "today": false
    },
    {
-    "c": 3,
+    "c": 0,
     "day": 7,
     "today": false
    },
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 12,
+    "c": 13,
     "day": 24,
     "today": true
    },
@@ -141,7 +141,7 @@
  ],
  "streak": {
   "current": 3,
-  "longest": 4
+  "longest": 3
  },
  "pins": [
   {
@@ -246,48 +246,12 @@
    "topics": []
   },
   {
-   "name": "StickBridge",
-   "url": "https://github.com/sshremoteh/StickBridge",
-   "text": "Serverless Android app converting Telegram sticker packs (WebP, TGS, WebM VP9) to WhatsApp sticker packs locally using C++ JNI (libwebp, rlottie, libvpx)",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "dnsset",
-   "url": "https://github.com/sshremoteh/dnsset",
-   "text": "Interactive TUI & CLI DNS manager for Linux and Termux",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "TermLinux",
-   "url": "https://github.com/sshremoteh/TermLinux",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "C",
-   "topics": []
-  },
-  {
    "name": "exteragram-plugin-skill",
    "url": "https://github.com/sshremoteh/exteragram-plugin-skill",
    "text": "AI Agent Skill & complete documentation for developing exteraGram Python plugins (SDK v1.4.4.3+, Elyx)",
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "sonopipe",
-   "url": "https://github.com/sshremoteh/sonopipe",
-   "text": "Stream system audio from PC (Linux/Windows) to Android smartphone via ADB USB with ultra-low latency.",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   },
   {
@@ -309,30 +273,12 @@
    "topics": []
   },
   {
-   "name": "RAC",
-   "url": "https://github.com/sshremoteh/RAC",
-   "text": "Rust Android Compiler - Ultra-fast standalone APK compiler, aligner and signer without JVM or Android SDK",
-   "fork": false,
-   "stars": 0,
-   "language": "Rust",
-   "topics": []
-  },
-  {
    "name": "telegram-agent-api",
    "url": "https://github.com/sshremoteh/telegram-agent-api",
    "text": "Local Telegram Agent API for AI agents with FastAPI, Telethon MTProto and MCP stdio",
    "fork": false,
    "stars": 0,
    "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "riff",
-   "url": "https://github.com/sshremoteh/riff",
-   "text": "Your best desktop music player.",
-   "fork": true,
-   "stars": 0,
-   "language": "JavaScript",
    "topics": []
   },
   {
