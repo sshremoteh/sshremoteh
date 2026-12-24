@@ -1,0 +1,311 @@
+{
+ "key": "38ebe84e",
+ "stars": 4,
+ "contributions": 100,
+ "repos": 18,
+ "followers": 1,
+ "languages": [
+  [
+   "Rust",
+   38507604
+  ],
+  [
+   "Python",
+   6428898
+  ],
+  [
+   "JavaScript",
+   4036960
+  ],
+  [
+   "Java",
+   3887261
+  ],
+  [
+   "C",
+   1341402
+  ],
+  [
+   "CSS",
+   1116000
+  ],
+  [
+   "Kotlin",
+   825947
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 18,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 19,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 20,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 21,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 22,
+    "today": false
+   },
+   {
+    "c": 13,
+    "day": 23,
+    "today": false
+   },
+   {
+    "c": 10,
+    "day": 24,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 3,
+  "longest": 4
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "Nebula-Launcher",
+   "url": "https://github.com/sshremoteh/Nebula-Launcher",
+   "text": "Nebula Launcher for Android - Minecraft Java Edition 26.3 Rust Client",
+   "fork": false,
+   "stars": 4,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "sshremoteh",
+   "url": "https://github.com/sshremoteh/sshremoteh",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "literec",
+   "url": "https://github.com/sshremoteh/literec",
+   "text": "Ultra-lightweight native Windows screen recorder (229 KB) using DXGI, WASAPI, and Media Foundation",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "soulshale-android",
+   "url": "https://github.com/sshremoteh/soulshale-android",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "riff-web",
+   "url": "https://github.com/sshremoteh/riff-web",
+   "text": "Browser & mobile port of Riff music player with offline audio cache and download support",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "agypatch",
+   "url": "https://github.com/sshremoteh/agypatch",
+   "text": "Native Omarchy Qt Quick GUI for patching Antigravity binaries",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "omarchy-config",
+   "url": "https://github.com/sshremoteh/omarchy-config",
+   "text": "Hyprland & Omarchy configuration, custom plugins, and animated wallpaper switcher",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": []
+  },
+  {
+   "name": "StickBridge",
+   "url": "https://github.com/sshremoteh/StickBridge",
+   "text": "Serverless Android app converting Telegram sticker packs (WebP, TGS, WebM VP9) to WhatsApp sticker packs locally using C++ JNI (libwebp, rlottie, libvpx)",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "dnsset",
+   "url": "https://github.com/sshremoteh/dnsset",
+   "text": "Interactive TUI & CLI DNS manager for Linux and Termux",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "TermLinux",
+   "url": "https://github.com/sshremoteh/TermLinux",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "C",
+   "topics": []
+  },
+  {
+   "name": "exteragram-plugin-skill",
+   "url": "https://github.com/sshremoteh/exteragram-plugin-skill",
+   "text": "AI Agent Skill & complete documentation for developing exteraGram Python plugins (SDK v1.4.4.3+, Elyx)",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "sonopipe",
+   "url": "https://github.com/sshremoteh/sonopipe",
+   "text": "Stream system audio from PC (Linux/Windows) to Android smartphone via ADB USB with ultra-low latency.",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Nova-repo",
+   "url": "https://github.com/sshremoteh/Nova-repo",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "nova-music",
+   "url": "https://github.com/sshremoteh/nova-music",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "RAC",
+   "url": "https://github.com/sshremoteh/RAC",
+   "text": "Rust Android Compiler - Ultra-fast standalone APK compiler, aligner and signer without JVM or Android SDK",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
+   "topics": []
+  },
+  {
+   "name": "telegram-agent-api",
+   "url": "https://github.com/sshremoteh/telegram-agent-api",
+   "text": "Local Telegram Agent API for AI agents with FastAPI, Telethon MTProto and MCP stdio",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "riff",
+   "url": "https://github.com/sshremoteh/riff",
+   "text": "Your best desktop music player.",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "sshremoteh.github.io",
+   "url": "https://github.com/sshremoteh/sshremoteh.github.io",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
