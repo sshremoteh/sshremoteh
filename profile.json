@@ -149,6 +149,10 @@
   "socials": {
     "items": [
       {
+        "icon": "brand:telegram",
+        "url": "https://t.me/sinorias"
+      },
+      {
         "icon": "brand:github",
         "url": "https://github.com/sshremoteh"
       },
